@@ -1,0 +1,1 @@
+// Canonical CI pipeline: see the repository-root Jenkinsfile. Configure the Jenkins CI job with Script Path = Jenkinsfile.

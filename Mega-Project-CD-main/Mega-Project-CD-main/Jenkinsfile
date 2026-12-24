@@ -1,0 +1,1 @@
+// Canonical CD pipeline: see the repository-root Jenkinsfile.cd. Configure the Jenkins CD job with Script Path = Jenkinsfile.cd.

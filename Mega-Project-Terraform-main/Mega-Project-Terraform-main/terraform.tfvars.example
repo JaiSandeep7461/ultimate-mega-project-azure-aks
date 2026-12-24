@@ -1,0 +1,10 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+resource_group_name = "rg-bankapp-aks"
+location = "Central India"
+cluster_name = "aks-bankapp"
+# Must be globally unique, lowercase alphanumeric, 5-50 chars.
+acr_name = "replacewithuniqueacrname"
+node_count = 2
+node_vm_size = "Standard_D2s_v5"
+# Optional: Entra service-principal OBJECT ID for Jenkins AKS admin access.
+jenkins_service_principal_object_id = ""

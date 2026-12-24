@@ -1,0 +1,28 @@
+# Ultimate Mega Project – Azure AKS command reference
+
+az login
+az account set --subscription <SUBSCRIPTION_ID>
+
+cd Mega-Project-Terraform-main/Mega-Project-Terraform-main
+cp terraform.tfvars.example terraform.tfvars
+# Edit subscription_id and globally unique acr_name in terraform.tfvars
+terraform init
+terraform fmt -recursive
+terraform validate
+terraform plan
+terraform apply
+terraform output
+
+az aks get-credentials --resource-group rg-bankapp-aks --name aks-bankapp --overwrite-existing
+kubectl get nodes
+kubectl get storageclass
+az acr login --name <ACR_NAME>
+az acr repository list --name <ACR_NAME> --output table
+
+# Optional ingress-nginx: configure DNS and ACME email before applying Ingress examples.
+helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+helm repo update
+helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace
+
+# Cleanup
+az group delete --name rg-bankapp-aks --yes --no-wait
